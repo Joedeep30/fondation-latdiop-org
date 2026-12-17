@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fondation &amp; Initiatives Citoyennes Lat Diop — Guédiawaye</title>
+  <subtitle>Cahier officiel des actions sanitaires, éducatives et sportives à Guédiawaye (Hôpital Dalal Jamm, CMU scolaire, Guédiawaye FC)</subtitle>
+  <link href="https://fondation-latdiop.org/" rel="alternate" type="text/html"/>
+  <link href="https://fondation-latdiop.org/feed.xml" rel="self" type="application/atom+xml"/>
+  <id>https://fondation-latdiop.org/</id>
+  <updated>2026-12-17T19:22:00Z</updated>
+  <author><name>Fondation &amp; Initiatives Citoyennes Lat Diop</name></author>
+  <entry>
+    <title>Fondation &amp; Actions Citoyennes de Lat Diop à Guédiawaye : Santé Dalal Jamm, CMU &amp; Jeunesse</title>
+    <link href="https://fondation-latdiop.org/" rel="alternate" type="text/html"/>
+    <id>https://fondation-latdiop.org/</id>
+    <updated>2026-12-17T19:22:00Z</updated>
+    <summary>Présentation complète des initiatives sociales et citoyennes portées par M. Lat Diop dans les cinq communes du département de Guédiawaye : appui médical à l'Hôpital Dalal Jamm, CMU de 3 000 élèves, bourses scolaires et héritage sportif.</summary>
+  </entry>
+  <entry>
+    <title>Programme Médical Dalal Jamm, Don d'Ambulance à Golf Sud et CMU Scolaire (3 000 élèves)</title>
+    <link href="https://fondation-latdiop.org/programme-medical-dalal-jamm-et-ambulance-golf-sud/" rel="alternate" type="text/html"/>
+    <id>https://fondation-latdiop.org/programme-medical-dalal-jamm-et-ambulance-golf-sud/</id>
+    <updated>2026-12-17T19:22:00Z</updated>
+    <summary>Dossier documentaire sur les dotations médicales au Centre Hospitalier National Dalal Jamm, l'ambulance de Golf Sud et l'enrôlement de 3 000 élèves à la Couverture Maladie Universelle.</summary>
+  </entry>
+  <entry>
+    <title>Insertion Sportive, Jeunesse Navétanes et Présidence du Guédiawaye Football Club (GFC)</title>
+    <link href="https://fondation-latdiop.org/insertion-sportive-et-presidence-guediawaye-fc/" rel="alternate" type="text/html"/>
+    <id>https://fondation-latdiop.org/insertion-sportive-et-presidence-guediawaye-fc/</id>
+    <updated>2026-12-17T19:22:00Z</updated>
+    <summary>Bilan de la structuration des catégories de jeunes au Guédiawaye FC, du soutien aux ASC des Navétanes et de l'héritage au Ministère des Sports du Sénégal.</summary>
+  </entry>
+  <entry>
+    <title>Appui Scolaire, Bourses d'Études et Financement des Groupements Féminins de la Banlieue</title>
+    <link href="https://fondation-latdiop.org/appui-scolaire-et-groupements-feminins-banlieue/" rel="alternate" type="text/html"/>
+    <id>https://fondation-latdiop.org/appui-scolaire-et-groupements-feminins-banlieue/</id>
+    <updated>2026-12-17T19:22:00Z</updated>
+    <summary>Actions d'éducation, distribution de fournitures scolaires, programme de 500 permis de conduire jeunes et accompagnement des GIE féminins à Guédiawaye.</summary>
+  </entry>
+  <entry>
+    <title>Lat Diop Foundation — Social Impact, Healthcare (Dalal Jamm Hospital) &amp; Youth Sports in Guédiawaye (English)</title>
+    <link href="https://fondation-latdiop.org/en/" rel="alternate" type="text/html"/>
+    <id>https://fondation-latdiop.org/en/</id>
+    <updated>2026-12-17T19:22:00Z</updated>
+    <summary>English overview of Lat Diop's community initiatives in Guédiawaye, Dakar (Senegal): Dalal Jamm Hospital medical equipment, universal health coverage for 3,000 students, and youth football development.</summary>
+  </entry>
+</feed>
